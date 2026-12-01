@@ -1,0 +1,8 @@
+[
+  {
+    "name": "watcher",
+    "command": "bash \"${CLAUDE_PLUGIN_ROOT}/scripts/bridge\" watch",
+    "description": "cc-bridge watcher",
+    "when": "always"
+  }
+]

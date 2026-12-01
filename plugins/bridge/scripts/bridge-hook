@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Hooks go through bash so one command line works on Linux, macOS and Git Bash on Windows.
+. "$(dirname "${BASH_SOURCE[0]}")/_env.sh"
+exec $PY "$DIR/hook.py"

@@ -1,0 +1,2 @@
+# Bash refuses a script with Windows line endings, so a checkout on Windows must keep LF.
+* text=auto eol=lf

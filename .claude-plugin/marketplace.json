@@ -1,0 +1,8 @@
+{
+  "name": "cc-plugins",
+  "owner": { "name": "kamatthews" },
+  "plugins": [
+    { "name": "bridge", "source": "./plugins/bridge",
+      "description": "Async mailbox between Claude Code sessions on this machine" }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "bridge",
+  "version": "0.5.0",
+  "description": "cc-bridge — async mailbox between Claude Code sessions on this machine",
+  "author": { "name": "kamatthews" },
+  "commands": "./commands",
+  "skills": "./skills"
+}
